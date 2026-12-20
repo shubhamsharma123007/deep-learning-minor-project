@@ -1,14 +1,32 @@
+🧠 Deep Learning Projects: ANN Regression & Classification
 
-Combined Cycle Power Plant Output Prediction
+This repository contains two foundational deep learning projects built using Artificial Neural Networks (ANN) to solve real-world regression and classification problems.
 
-A deep learning regression project using an Artificial Neural Network (ANN) to predict the net hourly electrical energy output of a Combined Cycle Power Plant from ambient sensor readings.
+📂 Projects Overview
 
-Dataset
 
-• Inputs: Ambient Temperature (AT), Exhaust Vacuum (V), Ambient Pressure (AP), Relative Humidity (RH)
-• Target: Net Hourly Electrical Energy Output (PE in MW)
-• Size: 9,568 samples
+1. ⚡ ANN Regression: Combined Cycle Power Plant Output Prediction
 
-Implementation
+• Objective: Predict the net hourly electrical energy output (PE in MW) of a power plant based on ambient sensor data (AT, V, AP, RH).
+• Architecture: Feedforward ANN with ReLU hidden layers, a linear output neuron, Adam optimizer, and MSE loss.
+• Evaluation: R² Score, Mean Absolute Error (MAE), and Root Mean Squared Error (RMSE).
 
-Built with Python, TensorFlow/Keras, Scikit-learn, Pandas, and NumPy. Features were normalized using StandardScaler and trained with a dense ANN (ReLU activation, Adam optimizer, MSE loss) to accurately forecast power generation.
+2. 🎯 ANN Classification: Predictive Classification Model
+
+• Objective: Classify input records into distinct target categories based on labeled feature data.
+• Architecture: Feedforward ANN with ReLU hidden layers, Sigmoid/Softmax output activation, Adam optimizer, and Binary/Categorical Cross-Entropy loss.
+• Evaluation: Accuracy, Precision, Recall, F1-Score, and Confusion Matrix.
+
+🛠️ Tech Stack
+
+• Language: Python
+• Frameworks & Libraries: TensorFlow / Keras, Scikit-learn, Pandas, NumPy, Matplotlib
+
+🚀 How to Run
+
+bash
+git clone https://github.com/your-username/your-repo-name.git
+pip install numpy pandas matplotlib scikit-learn tensorflow
+jupyter lab
+Use code with caution.
+
